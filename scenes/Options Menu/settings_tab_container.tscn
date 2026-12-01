@@ -42,27 +42,41 @@ theme_override_constants/margin_bottom = 24
 
 [node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Sound/MarginContainer" unique_id=329041343]
 layout_mode = 2
-theme_override_constants/separation = 32
+theme_override_constants/separation = 10
+alignment = 1
 
 [node name="Label" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=166291854]
 layout_mode = 2
-text = "Hello World!"
+text = "Master Volume"
+
+[node name="HSlider" type="HSlider" parent="TabContainer/Sound/MarginContainer/VBoxContainer/Label" unique_id=709142417]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.009000001
+anchor_top = 1.174
+anchor_right = 0.009000001
+anchor_bottom = 1.174
+offset_left = -8.136001
+offset_top = -8.002001
+offset_right = 164.864
+offset_bottom = 7.997999
+ticks_position = 3
 
 [node name="Label2" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=155649344]
 layout_mode = 2
-text = "Hello World!"
+text = "Audio Volume"
 
 [node name="Label3" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=1476632982]
 layout_mode = 2
-text = "Hello World!"
+text = "Background Volume"
 
 [node name="Label4" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=167987476]
 layout_mode = 2
-text = "Hello World!"
+text = "Sound Volume"
 
 [node name="Label5" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=943126093]
 layout_mode = 2
-text = "Hello World!"
+text = "Moaning Volume"
 
 [node name="Graphics" type="TabBar" parent="TabContainer" unique_id=1793167721]
 visible = false

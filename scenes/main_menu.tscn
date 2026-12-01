@@ -66,6 +66,30 @@ shadow_size = 4
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vrtb4"]
 bg_color = Color(0.14901961, 0.34901962, 0.38039216, 1)
 
+[sub_resource type="SystemFont" id="SystemFont_p84ax"]
+font_names = PackedStringArray("Segoe UI")
+font_weight = 600
+hinting = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bqqt6"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.21960784, 0.7607843, 0.89411765, 1)
+border_width_left = 2
+border_width_top = 10
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.88235295, 0.9254902, 0.9372549, 1)
+border_blend = true
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0.2231029, 0.2231029, 0.22310287, 0.6)
+shadow_size = 8
+
 [node name="MainMenu" type="Control" unique_id=1382516064]
 layout_mode = 3
 anchors_preset = 15
@@ -142,6 +166,16 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_ekxnf")
 theme_override_styles/hover = SubResource("StyleBoxFlat_06t4h")
 text = "Exit Game"
 
+[node name="Test" type="Button" parent="MarginContainer/VBoxContainer" unique_id=987545962]
+layout_mode = 2
+theme_override_constants/h_separation = 20
+theme_override_fonts/font = SubResource("SystemFont_p84ax")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_bqqt6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_06t4h")
+text = "Sleek/Modern Design"
+
 [node name="Options_Menu" parent="." unique_id=1541451099 instance=ExtResource("2_bqqt6")]
 visible = false
 layout_mode = 1
@@ -155,3 +189,4 @@ layout_mode = 1
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Gallery_Button" to="." method="_on_gallery_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Options_Button" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Exit_Button" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Test" to="." method="_on_exit_pressed"]
