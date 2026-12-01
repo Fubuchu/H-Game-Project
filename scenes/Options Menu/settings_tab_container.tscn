@@ -24,11 +24,11 @@ tab_alignment = 1
 current_tab = 0
 metadata/_edit_use_anchors_ = true
 
-[node name="Sound" type="TabBar" parent="TabContainer" unique_id=823876345]
+[node name="Audio" type="TabBar" parent="TabContainer" unique_id=823876345]
 layout_mode = 2
 metadata/_tab_index = 0
 
-[node name="MarginContainer" type="MarginContainer" parent="TabContainer/Sound" unique_id=1140035554]
+[node name="MarginContainer" type="MarginContainer" parent="TabContainer/Audio" unique_id=1140035554]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -40,27 +40,59 @@ theme_override_constants/margin_top = 24
 theme_override_constants/margin_right = 24
 theme_override_constants/margin_bottom = 24
 
-[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Sound/MarginContainer" unique_id=329041343]
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Audio/MarginContainer" unique_id=329041343]
 layout_mode = 2
 theme_override_constants/separation = 32
 
-[node name="Label" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=166291854]
+[node name="Label" type="Label" parent="TabContainer/Audio/MarginContainer/VBoxContainer" unique_id=166291854]
 layout_mode = 2
-text = "Hello World!"
+text = "Master"
 
-[node name="Label2" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=155649344]
+[node name="HSlider" type="HSlider" parent="TabContainer/Audio/MarginContainer/VBoxContainer/Label" unique_id=1616365887]
+custom_minimum_size = Vector2(100, 0)
+custom_maximum_size = Vector2(200, -1)
+layout_mode = 0
+offset_top = 28.0
+offset_right = 250.0
+offset_bottom = 44.0
+
+[node name="Label2" type="Label" parent="TabContainer/Audio/MarginContainer/VBoxContainer" unique_id=155649344]
 layout_mode = 2
-text = "Hello World!"
+text = "Sound Effects"
 
-[node name="Label3" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=1476632982]
+[node name="HSlider" type="HSlider" parent="TabContainer/Audio/MarginContainer/VBoxContainer/Label2" unique_id=2011070062]
+custom_minimum_size = Vector2(200, 0)
+custom_maximum_size = Vector2(200, -1)
+layout_mode = 0
+offset_top = 28.0
+offset_right = 250.0
+offset_bottom = 44.0
+
+[node name="Label3" type="Label" parent="TabContainer/Audio/MarginContainer/VBoxContainer" unique_id=1476632982]
 layout_mode = 2
-text = "Hello World!"
+text = "Background"
 
-[node name="Label4" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=167987476]
+[node name="HSlider" type="HSlider" parent="TabContainer/Audio/MarginContainer/VBoxContainer/Label3" unique_id=955809481]
+custom_minimum_size = Vector2(200, 0)
+custom_maximum_size = Vector2(200, -1)
+layout_mode = 0
+offset_top = 28.0
+offset_right = 250.0
+offset_bottom = 44.0
+
+[node name="Label4" type="Label" parent="TabContainer/Audio/MarginContainer/VBoxContainer" unique_id=167987476]
 layout_mode = 2
-text = "Hello World!"
+text = "Voice"
 
-[node name="Label5" type="Label" parent="TabContainer/Sound/MarginContainer/VBoxContainer" unique_id=943126093]
+[node name="HSlider" type="HSlider" parent="TabContainer/Audio/MarginContainer/VBoxContainer/Label4" unique_id=151226832]
+custom_minimum_size = Vector2(200, 0)
+custom_maximum_size = Vector2(200, -1)
+layout_mode = 0
+offset_top = 28.0
+offset_right = 250.0
+offset_bottom = 44.0
+
+[node name="Label5" type="Label" parent="TabContainer/Audio/MarginContainer/VBoxContainer" unique_id=943126093]
 layout_mode = 2
 text = "Hello World!"
 
